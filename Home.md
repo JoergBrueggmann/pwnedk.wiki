@@ -4,15 +4,9 @@
 
 New features the author want's to implement. If you want to see other features here let's start a discussion.
 
-## 1 Direct file input
+1. [Direct file input](https://github.com/JoergBrueggmann/pwnedk/wiki/Direct-file-input)
 
-[Direct file input](https://github.com/JoergBrueggmann/pwnedk/wiki/Direct-file-input)
+2. [Quiet](https://github.com/JoergBrueggmann/pwnedk/wiki/Quiet-(no-confirmation-for-deletion-in-direct-file-input))
 
-## 2 Quiet (no confirmation for deletion in direct file input)
-
-[Quiet](https://github.com/JoergBrueggmann/pwnedk/wiki/Quiet-(no-confirmation-for-deletion-in-direct-file-input))
-
-## 3 SHA-1 hash code instead of passwords
-
-[SHA-1 hash code instead of passwords](https://github.com/JoergBrueggmann/pwnedk/wiki/SHA%E2%80%901-hash-code-instead-of-passwords)
+3. [SHA-1 hash code instead of passwords](https://github.com/JoergBrueggmann/pwnedk/wiki/SHA%E2%80%901-hash-code-instead-of-passwords)
 
