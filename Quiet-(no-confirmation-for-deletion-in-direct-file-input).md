@@ -1,0 +1,1 @@
+In conjunction with **Direct file input** the switch *-q* will cause not ask for confirmation to delete the file.
