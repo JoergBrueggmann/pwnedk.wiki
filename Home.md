@@ -10,7 +10,7 @@ New features the author want's to implement. If you want to see other features h
 
 ## 2 Quiet (no confirmation for deletion in direct file input)
 
-In conjunction with **Direct file input** the switch *-q* will cause not ask for confirmation to delete the file.
+[Quiet](https://github.com/JoergBrueggmann/pwnedk/wiki/Quiet-(no-confirmation-for-deletion-in-direct-file-input))
 
 ## 3 SHA-1 hash code instead of passwords
 
